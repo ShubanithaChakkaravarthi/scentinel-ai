@@ -1,55 +1,26 @@
-# Scentinel-AI: Your Nose, Backed Up
+# Hi, I'm Shubanitha Chakkaravarthi 👋
 
-A web dashboard that monitors air quality through a smell sensor and warns people when something needs attention. It shows live temperature and humidity, tracks smell history, and alerts you on screen, by sound, by voice, and by email.
+**Electronics and Communication Engineering student** (3rd year, graduating 2028)
+Embedded Systems · Computer Vision · Web Development
 
-Built by **Team Phyro** for **SIH 2026** (Smart India Hackathon).
+I build embedded and real-time systems, from scheduling algorithms and simulators to ESP32 hardware projects with machine learning. I also build web dashboards to monitor and control them.
 
-> Scentinel-AI is a second nose, not a replacement for one. The hardware is not yet a certified fire, gas, or medical device, so keep your usual detectors in place.
+## Featured Projects
 
-## Features
+| Project | What it does | Tech |
+|---|---|---|
+| [Adaptive Hybrid Scheduler](https://github.com/ShubanithaChakkaravarthi/adaptive-hybrid-scheduler) | Real-time scheduling simulator comparing EDF, LLF, and an adaptive hybrid algorithm, with a Python dashboard | C, Python, Tkinter |
+| [ESP32 ML Object Detection](https://github.com/ShubanithaChakkaravarthi/esp32-ml-object-detection) | ESP32 firmware with an HTTP API to control hardware from a detection app | C++, Arduino |
+| [TraffixAI Smart Junction](https://github.com/ShubanithaChakkaravarthi/traffixai-smart-junction) | Browser-based junction dashboard using TensorFlow.js object detection, with offline mode | JavaScript, TensorFlow.js |
+| [Scentinel-AI](https://github.com/ShubanithaChakkaravarthi/scentinel-ai) | Air-quality dashboard with smell monitoring, voice and email alerts (SIH 2026) | HTML, CSS, JavaScript, Chart.js |
 
-- **Live dashboard:** current air status, temperature, and humidity
-- **Trend chart:** the last 60 readings
-- **Smell breakdown:** which smells were detected most often
-- **Alerts:** on-screen banner, beep, and spoken warning
-- **Contacts:** notify trusted people by email when a hazard is detected
-- **Weekly report:** a summary of the week's readings
-- **History:** view, clear, or export readings as CSV
-- **Demo mode:** try the full dashboard without hardware
+## Skills
 
-## Getting Started
+- **Languages:** C, C++, Python, JavaScript, HTML/CSS
+- **Embedded:** ESP32, Arduino, real-time scheduling
+- **Tools:** Git, GitHub, MATLAB, Proteus, Arduino IDE
 
-1. Download or clone this repo.
-2. Open `index.html` in a modern browser such as Chrome or Edge.
-3. Click **Settings** and then **Try demo** to see the dashboard with sample data.
+## Connect
 
-To use a real sensor, connect the hardware from the **Connection** section in Settings.
-
-## Sync Across Devices (Optional)
-
-By default, contacts and data are saved only in the current browser. To sync across devices, connect a Firebase project from the **Connection** section.
-
-## Email Alerts (Optional)
-
-Contacts with an email address receive a real email when a hazard is detected, if EmailJS is set up:
-
-1. Create a free account at https://www.emailjs.com.
-2. Add an email service and an email template.
-3. Copy your Service ID, Template ID, and Public Key into the EmailJS settings section of `index.html`.
-
-Without this setup, alerts are logged on screen but not sent. Phone numbers are stored for reference only, because SMS needs a backend service that is not included.
-
-## Technologies
-
-- HTML, CSS, and JavaScript
-- Chart.js for graphs
-- EmailJS for email alerts
-- Firebase (optional) for syncing data
-- Google Fonts (Manrope, JetBrains Mono)
-
-## Project Files
-
-## Author
-
-**Shubanitha Chakkaravarthi**: Electronics and Communication Engineering student, Team Phyro
-[GitHub](https://github.com/ShubanithaChakkaravarthi) · [LinkedIn](https://linkedin.com/in/shubanitha-chakkaravarthi-46540b338)
+- LinkedIn: [linkedin.com/in/shubanitha-chakkaravarthi-46540b338](https://linkedin.com/in/shubanitha-chakkaravarthi-46540b338)
+- Email: YOUR_EMAIL_HERE
